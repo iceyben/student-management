@@ -1,6 +1,6 @@
-import studentRouter from "./student.routes";
-import attendanceRouter from "./attendance.routes";
-import userRouter from "./user.routes";
+import studentRouter from "./studentRoutes";
+import attendanceRouter from "./attendanceRoutes";
+import userRouter from "./userRoutes";
 
 import { Router } from "express";
 

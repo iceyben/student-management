@@ -1,3 +1,3 @@
-export * from "./students.service";
-export * from "./attendance.service";
-export * from "./user.service";
+export * from "./studentsService";
+export * from "./attendanceService";
+export * from "./userService";

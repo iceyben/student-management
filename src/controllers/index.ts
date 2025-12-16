@@ -1,3 +1,3 @@
-export * from "./student.controller";
-export * from "./attendance.controller";
-export * from  "./user.controller";
+export * from "./studentController";
+export * from "./attendanceController";
+export * from  "./userController";
